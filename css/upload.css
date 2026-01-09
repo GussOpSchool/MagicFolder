@@ -143,10 +143,10 @@ header nav.show {
 }
 
 #morebutt {
-    height: 60px;
+    height: 40px;
     position: absolute;
-    top: 40px;
-    right: 20px;
+    top: 50px;
+    right: 50px;
     cursor: pointer;
     display: block;
 }

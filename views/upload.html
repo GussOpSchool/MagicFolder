@@ -24,39 +24,42 @@
         <img id="morebutt" src="../img/MoreButton.png">
     </header>
 
-    <section>
-        <form method="">
-            <article>
+    <main>
+        <section>
+            <form method="">
+                <article>
+    
+                    <h2>Upload</h2>
+    
+                    <input type="file" id="uploader" hidden accept="*">
+                    <label for="uploader" class="bigbutt">Click to here upload a file</label>
+    
+                    <div id="element"></div>
+    
+                </article>
+                <article class="fileup">
+    
+                    <img class="filesym" src="https://placehold.co/200/FFFFFF/1e2c3c">
+    
+                    <div class="fileinfo">
+                        <h2>File Type:</h2>
+                        <p id="name">PNG</p>
+                        <label for="folders" id="folderlabel">Folder:</label>
+                        <select name="folders" id="folders">
+                            <option value="">Root</option>
+                            <option value="folder1">Folder 1</option>
+                            <option value="folder2">Folder 2</option>
+                            <option value="folder3">Folder 3</option>
+                        </select>
+                    </div>
+    
+                </article>
+    
+                <button id="upload" class="button">Submit all files</button>
+    
+            </section>
+    </main>
 
-                <h2>Upload</h2>
-
-                <input type="file" id="uploader" hidden accept="*">
-                <label for="uploader" class="bigbutt">Click to here upload a file</label>
-
-                <div id="element"></div>
-
-            </article>
-            <article class="fileup">
-
-                <img class="filesym" src="https://placehold.co/200/FFFFFF/1e2c3c">
-
-                <div class="fileinfo">
-                    <h2>File Type:</h2>
-                    <p id="name">PNG</p>
-                    <label for="folders" id="folderlabel">Folder:</label>
-                    <select name="folders" id="folders">
-                        <option value="">Root</option>
-                        <option value="folder1">Folder 1</option>
-                        <option value="folder2">Folder 2</option>
-                        <option value="folder3">Folder 3</option>
-                    </select>
-                </div>
-
-            </article>
-
-            <button id="upload" class="button">Submit all files</button>
-
-    </section>
 
 
     <script src="../js/menubutt.js"></script>

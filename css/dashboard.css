@@ -142,10 +142,10 @@ header nav.show {
 }
 
 #morebutt {
-    height: 60px;
+    height: 40px;
     position: absolute;
-    top: 40px;
-    right: 20px;
+    top: 50px;
+    right: 50px;
     cursor: pointer;
     display: block;
 }
@@ -203,14 +203,12 @@ aside li {
         display: none;
     }
 
-    /* Filesym inline on tablet+ */
     .filesym {
         display: inline-block;
         margin: 25px 10px;
         width: 200px;
     }
 
-    /* Ensure they are centered in the section */
     section {
         text-align: center;
     }
